@@ -22,6 +22,8 @@ bot = discord.Client(intents=intents)
 
 @bot.event
 async def on_ready():
+    await database.connect()
+    print("Neon database connected!")
     print(f"Logger is online as {bot.user}!")
     print("Message relay is ready!")
 
